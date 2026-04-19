@@ -1,0 +1,44 @@
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> go run main.go why-go
+
+  ██╗      █████╗ ███╗   ██╗ ██████╗ ███████╗████████╗ █████╗ ████████╗███████╗
+  ██║     ██╔══██╗████╗  ██║██╔════╝ ██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔════╝
+  ██║     ███████║██╔██╗ ██║██║  ███╗███████╗   ██║   ███████║   ██║   ███████╗
+  ██║     ██╔══██║██║╚██╗██║██║   ██║╚════██║   ██║   ██╔══██║   ██║   ╚════██║
+  ███████╗██║  ██║██║ ╚████║╚██████╔╝███████║   ██║   ██║  ██║   ██║   ███████║
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚══════╝
+
+  🇮🇩  Popular Programming Languages in Indonesia – Powered by Go
+────────────────────────────────────────────────────────────────────────
+
+💡  WHY LEARN GOLANG?
+
+  🚀  Blazing Fast Compilation
+      Compiles in seconds. No waiting for slow builds.
+
+  ⚡  True Concurrency
+      Goroutines are lightweight threads — you can run thousands with minimal memory.
+
+  📦  Single Binary Output
+      Deploy ONE file. No JVM, no Python runtime, no dependency hell.
+
+  🛠️   Built-in Tooling
+      `go fmt`, `go test`, `go build` — everything you need is included.
+
+  🌐  Dominant in Cloud & DevOps
+      Docker, Kubernetes, Terraform are all written in Go.
+
+  🏢  Used by Top Indonesian Startups
+      Gojek, Tokopedia, Grab, Halodoc — they all use Go in production.
+
+  📚  Simple Syntax
+      Fewer language features = easier to read and maintain code.
+
+  ♻️   Built-in Garbage Collector
+      Memory is managed for you, unlike C/C++.
+
+────────────────────────────────────────────────────────────────────────
+
+  "Go is designed for the kind of software Google builds:
+   large, distributed, written by many engineers." — Rob Pike
+
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> 

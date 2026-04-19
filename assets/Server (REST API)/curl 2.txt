@@ -1,0 +1,35 @@
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> curl http://localhost:9090/api/compare
+
+Security Warning: Script Execution Risk
+Invoke-WebRequest parses the content of the web page. Script code in the web page might be run when the page 
+ is parsed.
+      RECOMMENDED ACTION:                                                                                          Use the -UseBasicParsing switch to avoid script code execution.                                                                                                                                                           Do you want to continue?                                                                               
+
+[Y] Yes  [A] Yes to All  [N] No  [L] No to All  [S] Suspend  [?] Help (default is "N"): Y
+
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"comparison":[{"aspect":"Paradigm","values":{"Golang":"Procedural + minimal
+                    OOP","Java":"Classical
+                    OOP","Python":"Multi-paradigm"}},{"aspect":"Performance","values":{"Golang":"Very        
+                    Fast","Java":"High...
+RawContent        : HTTP/1.1 200 OK
+                    Access-Control-Allow-Origin: *
+                    Content-Length: 706
+                    Content-Type: application/json
+                    Date: Sun, 19 Apr 2026 08:27:44 GMT
+
+                    {"comparison":[{"aspect":"Paradigm","values":{"Golang":"Pro...
+Forms             : {}
+Headers           : {[Access-Control-Allow-Origin, *], [Content-Length, 706], [Content-Type,
+                    application/json], [Date, Sun, 19 Apr 2026 08:27:44 GMT]}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : mshtml.HTMLDocumentClass
+RawContentLength  : 706
+
+
+
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> 

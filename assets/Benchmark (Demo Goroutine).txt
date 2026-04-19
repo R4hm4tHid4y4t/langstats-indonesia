@@ -1,0 +1,39 @@
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> go run main.go benchmark
+
+  ██╗      █████╗ ███╗   ██╗ ██████╗ ███████╗████████╗ █████╗ ████████╗███████╗
+  ██║     ██╔══██╗████╗  ██║██╔════╝ ██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔════╝
+  ██║     ███████║██╔██╗ ██║██║  ███╗███████╗   ██║   ███████║   ██║   ███████╗
+  ██║     ██╔══██║██║╚██╗██║██║   ██║╚════██║   ██║   ██╔══██║   ██║   ╚════██║
+  ███████╗██║  ██║██║ ╚████║╚██████╔╝███████║   ██║   ██║  ██║   ██║   ███████║
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚══════╝
+
+  🇮🇩  Popular Programming Languages in Indonesia – Powered by Go
+────────────────────────────────────────────────────────────────────────
+
+⚡  GOROUTINE CONCURRENCY DEMO
+  Simulating 8 concurrent workers processing tasks in parallel...
+────────────────────────────────────────────────────────────────────────
+  [Go] Spawning goroutine #1 ...
+  [Go] Spawning goroutine #2 ...
+  [Go] Spawning goroutine #3 ...
+  [Go] Spawning goroutine #4 ...
+  [Go] Spawning goroutine #5 ...
+  [Go] Spawning goroutine #6 ...
+  [Go] Spawning goroutine #7 ...
+  [Go] Spawning goroutine #8 ...
+
+  Worker #5  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 30ms
+  Worker #7  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 31ms
+  Worker #6  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 31ms
+  Worker #1  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 35ms
+  Worker #3  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 38ms
+  Worker #4  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 40ms
+  Worker #2  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 43ms
+  Worker #8  ▓▓▓▓▓▓▓▓▓▓  10 tasks in 47ms
+
+────────────────────────────────────────────────────────────────────────
+  ✅ Total tasks completed : 80
+  ⏱  Total wall-clock time : 48ms
+  🚀 Why Go? — 8 goroutines ran CONCURRENTLY with near-zero overhead!
+
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> 

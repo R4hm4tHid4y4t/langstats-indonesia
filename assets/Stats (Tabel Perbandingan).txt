@@ -1,0 +1,72 @@
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> go run main.go stats
+
+  ██╗      █████╗ ███╗   ██╗ ██████╗ ███████╗████████╗ █████╗ ████████╗███████╗
+  ██║     ██╔══██╗████╗  ██║██╔════╝ ██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔════╝
+  ██║     ███████║██╔██╗ ██║██║  ███╗███████╗   ██║   ███████║   ██║   ███████╗ 
+  ██║     ██╔══██║██║╚██╗██║██║   ██║╚════██║   ██║   ██╔══██║   ██║   ╚════██║ 
+  ███████╗██║  ██║██║ ╚████║╚██████╔╝███████║   ██║   ██║  ██║   ██║   ███████║ 
+  ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚══════╝ 
+
+  🇮🇩  Popular Programming Languages in Indonesia – Powered by Go
+────────────────────────────────────────────────────────────────────────
+
+📊  LANGUAGE COMPARISON TABLE (Indonesia, 2024)
+
+┌─────────────────────────────────────────────────────┐
+│  #1  Golang                                          │
+└─────────────────────────────────────────────────────┘
+  Paradigm:          Procedural + minimal OOP
+  Compilation:       Native binary
+  Performance:       Very Fast
+  Concurrency:       Goroutines + Channels
+  Error Model:       Explicit error return values
+  Ease of Learning:  ████████████████░░░░ 8/10
+  Speed Score:       ████████████████████ 10/10
+  Ecosystem Score:   ████████████████░░░░ 8/10
+  Use Cases:
+    → High-performance backend API
+    → Microservices
+    → Cloud-native apps
+    → DevOps tools (Docker, K8s)
+  Indonesian Companies:
+    Gojek, Tokopedia, Grab, Halodoc, Kumparan, Ruangguru
+
+┌─────────────────────────────────────────────────────┐
+│  #2  Python                                          │
+└─────────────────────────────────────────────────────┘
+  Paradigm:          Multi-paradigm
+  Compilation:       Interpreted
+  Performance:       Moderate
+  Concurrency:       Threads / AsyncIO
+  Error Model:       Try-Except exceptions
+  Ease of Learning:  ████████████████████ 10/10
+  Speed Score:       ██████████░░░░░░░░░░ 5/10
+  Ecosystem Score:   ████████████████████ 10/10
+  Use Cases:
+    → Data Science & AI/ML
+    → Scripting & automation
+    → Web (Django, Flask)
+    → Research
+  Indonesian Companies:
+    Traveloka, Bukalapak, Dana, Tiket.com
+
+┌─────────────────────────────────────────────────────┐
+│  #3  Java                                            │
+└─────────────────────────────────────────────────────┘
+  Paradigm:          Classical OOP
+  Compilation:       JVM (bytecode)
+  Performance:       High
+  Concurrency:       Threads + Executor
+  Error Model:       Try-Catch exceptions
+  Ease of Learning:  ████████████░░░░░░░░ 6/10
+  Speed Score:       ████████████████░░░░ 8/10
+  Ecosystem Score:   ██████████████████░░ 9/10
+  Use Cases:
+    → Enterprise applications
+    → Android development
+    → Banking systems
+    → Large-scale backend
+  Indonesian Companies:
+    Bank BRI, Mandiri, BCA Tech, Shopee Indonesia
+
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> 

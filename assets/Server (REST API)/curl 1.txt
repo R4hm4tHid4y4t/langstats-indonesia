@@ -1,0 +1,34 @@
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> curl http://localhost:9090/api/languages
+
+Security Warning: Script Execution Risk
+Invoke-WebRequest parses the content of the web page. Script code in the web page might be run when the page 
+ is parsed.
+      RECOMMENDED ACTION:                                                                                          Use the -UseBasicParsing switch to avoid script code execution.                                                                                                                                                           Do you want to continue?                                                                               
+
+[Y] Yes  [A] Yes to All  [N] No  [L] No to All  [S] Suspend  [?] Help (default is "N"): Y
+
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"data":[{"name":"Golang","paradigm":"Procedural + minimal OOP","compilation":"Native    
+                    binary","performance":"Very Fast","concurrency":"Goroutines +
+                    Channels","error_model":"Explicit error return value...
+RawContent        : HTTP/1.1 200 OK
+                    Access-Control-Allow-Origin: *
+                    Content-Length: 1493
+                    Content-Type: application/json
+                    Date: Sun, 19 Apr 2026 08:26:51 GMT
+
+                    {"data":[{"name":"Golang","paradigm":"Procedural + minimal...
+Forms             : {}
+Headers           : {[Access-Control-Allow-Origin, *], [Content-Length, 1493], [Content-Type,
+                    application/json], [Date, Sun, 19 Apr 2026 08:26:51 GMT]}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : mshtml.HTMLDocumentClass
+RawContentLength  : 1493
+
+
+
+PS F:\SEMESTER 6\Topik Khusus\langstats-indonesia> 
